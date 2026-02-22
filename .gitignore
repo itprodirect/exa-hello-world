@@ -30,3 +30,7 @@ pip-wheel-metadata/
 # ---- Logs / temp ----
 *.log
 *.tmp
+
+# ---- Secrets ----
+.env
+.env.local
