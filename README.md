@@ -14,6 +14,9 @@ pip install -e ".[dev]"
 # 2. Configure your API key
 cp .env.example .env
 # Edit .env and add your Exa API key
+# python-dotenv loads .env automatically; or export manually:
+#   bash/zsh:    set -a; source .env; set +a
+#   PowerShell:  $env:EXA_API_KEY="your_key_here"
 
 # 3. Search the web
 exa-search "latest AI research"
