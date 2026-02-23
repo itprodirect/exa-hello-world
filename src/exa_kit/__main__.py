@@ -4,6 +4,7 @@ import click
 
 from exa_kit.cli.search import search
 from exa_kit.cli.note import note
+from exa_kit.cli.cache_cmd import cache
 
 
 @click.group()
@@ -19,6 +20,7 @@ def cli():
 
 cli.add_command(search, "search")
 cli.add_command(note, "note")
+cli.add_command(cache, "cache")
 
 if __name__ == "__main__":
     cli()
