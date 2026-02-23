@@ -8,7 +8,6 @@ __pycache__/
 .venv/
 venv/
 ENV/
-.env/
 
 # ---- Jupyter ----
 .ipynb_checkpoints/
@@ -30,3 +29,19 @@ pip-wheel-metadata/
 # ---- Logs / temp ----
 *.log
 *.tmp
+
+# ---- Secrets ----
+.env
+.env.local
+.env.production
+
+# ---- Tool configs ----
+.claude/
+
+# ---- Test/Coverage ----
+.pytest_cache/
+htmlcov/
+.coverage
+
+# ---- Cache ----
+.exa_cache/
